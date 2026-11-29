@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-luma",
-  "version": "1.1.4",
-  "releaseID": "weekly-upstream-20261122",
+  "version": "1.1.5",
+  "releaseID": "weekly-upstream-20261129",
   "source": {
-    "commit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
-    "baseCommit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
+    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
     "workingTree": false,
-    "inputsSHA256": "5b64cfae284ecf9a081f1c08d5b5dff83915b3c57b62669a3408e51a52961cb5"
+    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
   },
   "dependencies": [
     {
@@ -17,28 +17,28 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261122",
-      "notes": "Align the provider request identity with @ai-sdk/luma 3.0.86 after comparing source, declarations and matching-release tests against 3.0.84. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request-header update."
+      "id": "weekly-upstream-20261129",
+      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/luma 3.0.86 to 3.0.88. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
+      "compatibility": "Source-compatible request identity refresh."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-luma",
   "upstream": [
     {
       "name": "@ai-sdk/luma",
-      "reviewedVersion": "3.0.86",
+      "reviewedVersion": "3.0.88",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.luma`, `LumaImageModel`, `LumaProviderTests.swift`; 2026-11-01 delta: Docs/Archive/WeeklyUpstreamAudit20261101.json; 2026-11-08 delta: Docs/Archive/WeeklyUpstreamAudit20261108.json; 2026-11-14 delta: Docs/Archive/WeeklyUpstreamAudit20261114.json; 2026-11-15 delta: Docs/Archive/WeeklyUpstreamAudit20261115.json; 2026-11-22 delta: Docs/Archive/WeeklyUpstreamAudit20261122.json",
+      "evidence": "`AIProviders.luma`, `LumaImageModel`, `LumaProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-xCVzdwGCm+aE0V3m2lXwgcTd+uy9gsWj8M86esqgw8oii4PKM8D3/unsLnjNH+UhqOyuR9+yR8GdRbV1AS3clg==",
-      "sourceRef": "npm:@ai-sdk/luma@3.0.86",
-      "testRef": "3dad57f204c7332178d28c3467c7311875b66a3e",
+      "archiveIntegrity": "sha512-YHzMbDlmB7nU/PRSdXO8X+vG/m0U7KPKAyUmcLhxmZwMNYXPKbJ1A5+3dLivaY6B4lJZEh3e9C/60tuqki3vng==",
+      "sourceRef": "npm:@ai-sdk/luma@3.0.88",
+      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-22: reviewed the published source and declarations and the matching-release test diffs. Native evidence and explicitly retained coverage gaps are in Docs/Archive/WeeklyUpstreamAudit20261122.json."
+      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -73,7 +73,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Sources/SwiftAILuma/LumaProvider.swift",
-      "sha256": "58447f6ff17e16e35f6e20570cf52c617a94afbc3ef124e96dd9cb35557adae0"
+      "sha256": "7709fcc05d09b6a514999afe5009e06941e2be016648eab398d25e0a1d18fdaa"
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/FixtureDownloadTransport.swift",
@@ -81,7 +81,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/LumaProviderTests.swift",
-      "sha256": "ce3c11c79abf71b05b1b9a8c129ea4e4cb6b015583da70be619fb0f3e543f368"
+      "sha256": "9d6bc6aa19992a2f9225843ffc210f72135d2b38a94d8f25d23728ac72f3883b"
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/TestSupport.swift",
