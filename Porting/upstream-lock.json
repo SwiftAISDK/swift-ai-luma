@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/luma",
-      "reviewedVersion": "3.0.91",
+      "reviewedVersion": "3.0.95",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.luma`, `LumaImageModel`, `LumaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.luma`, `LumaImageModel`, `LumaProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-8tDe5ey/4zhbLWWGbQlDYdySTCZy21wnT0AhBsIrTUyOzpMODB0uGgwDn5skyax7kV2fchLnX9z2wO5Ik4iEsA==",
-      "sourceRef": "npm:@ai-sdk/luma@3.0.91",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-gU7rT3xedks9Q8Nm3chXAM+/5ztLqz0fbyy5Ch9MebPWsIGde78v7n4Vbni7XyhJsRWedaGbirEdjmvul8pk+Q==",
+      "sourceRef": "npm:@ai-sdk/luma@3.0.95",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/luma request identity to 3.0.95."
     }
   ]
 }

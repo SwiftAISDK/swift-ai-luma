@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0
+## 1.2.1
 
-- Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/luma 3.0.91.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0.
+- Refresh the @ai-sdk/luma request identity to 3.0.95.
+  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.

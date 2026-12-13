@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-luma",
-  "version": "1.2.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.2.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -17,28 +17,28 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/luma 3.0.91.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/luma request identity to 3.0.95.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-luma",
   "upstream": [
     {
       "name": "@ai-sdk/luma",
-      "reviewedVersion": "3.0.91",
+      "reviewedVersion": "3.0.95",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.luma`, `LumaImageModel`, `LumaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.luma`, `LumaImageModel`, `LumaProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-8tDe5ey/4zhbLWWGbQlDYdySTCZy21wnT0AhBsIrTUyOzpMODB0uGgwDn5skyax7kV2fchLnX9z2wO5Ik4iEsA==",
-      "sourceRef": "npm:@ai-sdk/luma@3.0.91",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-gU7rT3xedks9Q8Nm3chXAM+/5ztLqz0fbyy5Ch9MebPWsIGde78v7n4Vbni7XyhJsRWedaGbirEdjmvul8pk+Q==",
+      "sourceRef": "npm:@ai-sdk/luma@3.0.95",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/luma request identity to 3.0.95."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -73,11 +73,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Sources/SwiftAILuma/LumaProvider.swift",
-      "sha256": "3add9c8bc297c4c32edf128e0abe7b9f1d57e2ef6c56887b6b2a8000f5be4994"
+      "sha256": "084ef9408be3ee95654de1ad2c4e7daf861b42c53d0fdd5316a85627bd8859a7"
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Sources/SwiftAILuma/PublishedModelCapabilities.swift",
-      "sha256": "ea26bb6fe9f26f3c0dbed2fa3d066fe6e83b5b48e4ffd5e56ab58cedd8590973"
+      "sha256": "c2fa174bdd14e00fca428b0c2a9cc6a7bfbd14ed0796d91e894a48af941181c0"
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/FixtureDownloadTransport.swift",
@@ -85,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/LumaProviderTests.swift",
-      "sha256": "09b7b34bea633d2297ddef772a00fcaf001de523da7c6ede24617e99ec22432a"
+      "sha256": "bd97c227120d168f5237558426223fe03279f52143ad09f43f7c51519c1b772d"
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/TestSupport.swift",
