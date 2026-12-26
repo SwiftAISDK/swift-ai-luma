@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-luma",
-  "version": "1.2.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.2.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/luma request identity to 3.0.95.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/luma request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-luma",
   "upstream": [
     {
       "name": "@ai-sdk/luma",
-      "reviewedVersion": "3.0.95",
+      "reviewedVersion": "3.0.102",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.luma`, `LumaImageModel`, `LumaProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-luma/Porting/map.json and the package test suite. Matching-release comparison for 3.0.95 to 3.0.102.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-gU7rT3xedks9Q8Nm3chXAM+/5ztLqz0fbyy5Ch9MebPWsIGde78v7n4Vbni7XyhJsRWedaGbirEdjmvul8pk+Q==",
-      "sourceRef": "npm:@ai-sdk/luma@3.0.95",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-vRv8/6ZdnDSzTYVgYJoI+SyB0YY3ealFMDVhfUlqUpYJMliv+qtZWQS4GmXD3u51Ho1DuDHXWTjqn/x9iRFyXw==",
+      "sourceRef": "npm:@ai-sdk/luma@3.0.102",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/luma request identity to 3.0.95."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -73,7 +73,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Sources/SwiftAILuma/LumaProvider.swift",
-      "sha256": "084ef9408be3ee95654de1ad2c4e7daf861b42c53d0fdd5316a85627bd8859a7"
+      "sha256": "bdb69dbd023838c4cc6c6683d112a21e6fd2b9d795902d33fd2fd8185b2a23a2"
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Sources/SwiftAILuma/PublishedModelCapabilities.swift",
@@ -85,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/LumaProviderTests.swift",
-      "sha256": "bd97c227120d168f5237558426223fe03279f52143ad09f43f7c51519c1b772d"
+      "sha256": "95d9efa18fc9260d1bb6819564e7421eb7a467029b1f31019224bd6ac267d7b8"
     },
     {
       "canonicalPath": "Packages/swift-ai-luma/Tests/SwiftAILumaTests/TestSupport.swift",

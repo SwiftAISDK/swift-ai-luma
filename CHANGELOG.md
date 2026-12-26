@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.1
+## 1.2.2
 
-- Refresh the @ai-sdk/luma request identity to 3.0.95.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Refresh @ai-sdk/luma request identification.
+  Compatibility: Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0.
